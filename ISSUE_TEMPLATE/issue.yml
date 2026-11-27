@@ -1,0 +1,24 @@
+name: Issue
+description: A change, new feature or bug. See the development workflow in dev-guidelines.
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What should be done and why?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: When is the issue done? Checked off before the issue is closed.
+      value: |
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Links, dependencies, open questions. Optional.
